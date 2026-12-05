@@ -212,20 +212,15 @@ footer .copy { margin-top: 10px; }
 .spotlight { color: var(--muted); font-size: 15px; }
 .spotlight strong { color: var(--gold); }
 
-/* Addon monogram placeholder tiles (48x48) — replace with real CurseForge icons when available */
-.monogram {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+/* Addon icons (48x48) — real CurseForge icons, v14 */
+.addon-icon {
   width: 48px;
   height: 48px;
   border-radius: 10px;
-  background: #0d0a1a;
   border: 1px solid rgba(242, 201, 76, 0.4);
-  color: var(--gold);
-  font-size: 26px;
-  font-weight: 800;
   margin-bottom: 10px;
+  display: block;
+  object-fit: cover;
 }
 
 /* Filter pills */
