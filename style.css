@@ -322,3 +322,8 @@ footer { text-align: center; }
   .nav-search input { flex: 1; width: auto; }
   .featured { flex-direction: column; }
 }
+
+/* v24 — changelog strip at the top of the home page */
+.changelog-strip { border-left: 4px solid var(--gold); }
+.changelog-strip h2 { margin-top: 0; }
+.changelog-strip ul { margin-bottom: 10px; }
