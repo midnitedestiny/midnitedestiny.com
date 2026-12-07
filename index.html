@@ -24,132 +24,106 @@
     <a class="brand" href="index.html">Midnite<span>Destiny</span></a>
     <a class="link active" href="index.html">Home</a>
     <a class="link" href="index.html#addons">Addons</a>
+    <a class="link" href="index.html#guides">Guides</a>
+    <a class="link" href="how-to-find-housing-decor-vendors.html">Housing Decor</a>
     <a class="link" href="about.html">About</a>
     <a class="link" href="support.html">Support</a>
     <a class="link" href="contact.html">Contact</a>
+    <form class="nav-search" action="index.html" method="get" role="search"><input type="search" name="q" placeholder="Search addons, guides&hellip;" aria-label="Search the site"><button type="submit">Search</button></form>
   </nav>
 </header>
-
+<div class="subbar"><div class="subbar-in"><span><strong>Featured:</strong> <a href="decor-vendor.html">Decor Vendor 2.33</a></span><span><a href="winter-veil-housing-decor.html">Winter Veil — Dec 15</a></span><span><a href="how-to-find-housing-decor-vendors.html">How to Find Vendors</a></span><span><a href="simpletarget.html">SimpleTarget 1.02</a></span><span><a href="index.html#updates">Latest Updates</a></span></div></div>
 <main>
-  <section class="hero">
-    <img class="hero-img" src="hero.png" alt="MidniteDestiny — a cozy cottage under a midnight sky with gold stars and a crescent moon">
+  <div class="layout">
+  <div class="content-col">
     <h1>Midnite<span>Destiny</span></h1>
-    <p class="spotlight">Featured addon: <strong><a href="decor-vendor.html">Decor Vendor</a></strong> — find every vendor that sells housing decor in WoW.</p>
-    <p class="tag">World of Warcraft addons for housing decor, leveling, and quality of life — made by a player, for players. <strong>Free on CurseForge.</strong></p>
-    <p>
-      <a class="btn gold" href="#addons">Browse the addons</a>
-      <a class="btn support" href="https://paypal.me/midnitedestiny">Support on PayPal</a>
-    </p>
-  </section>
+    <p class="lead">World of Warcraft addons for housing decor, leveling, and quality of life — made by a player, for players. <strong>Free on CurseForge.</strong></p>
 
-  <section id="addons">
-    <h2>All the addons</h2>
-    <p class="lead">Seven addons, all by MidniteDestiny. Click any card for details, commands, and the download link.</p>
-    <div class="filters" role="group" aria-label="Filter addons by game version">
-      <button type="button" class="filter-btn active" data-filter="all">All (7)</button>
-      <button type="button" class="filter-btn" data-filter="retail">Retail WoW (4)</button>
-      <button type="button" class="filter-btn" data-filter="forever">WoW: Forever (6)</button>
-    </div>
-    <div class="grid">
-
-      <article class="card" data-game="retail">
-        <img class="addon-icon" src="icon-decor-vendor.png" alt="Decor Vendor icon" width="48" height="48">
-        <span class="badge live">Live — v2.33</span>
-        <h3><a href="decor-vendor.html">Decor Vendor</a></h3>
-        <p>Find every vendor that sells housing decor — with a gallery, previews, and waypoints to get you there.</p>
-        <p class="meta"><span class="game-badge retail">Retail WoW</span><span class="game-badge cat">Housing</span></p>
-        <div class="actions">
-          <a class="primary" href="decor-vendor.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/decor-vendor">CurseForge</a>
+    <section class="box featured-box">
+      <h2>Featured addon</h2>
+      <div class="featured">
+        <img class="addon-icon featured-icon" src="icon-decor-vendor.png" alt="Decor Vendor icon" width="64" height="64">
+        <div>
+          <span class="badge live">Live — v2.33</span>
+          <h3>Decor Vendor</h3>
+          <p>Find every vendor that sells housing decor — with a gallery, previews, and waypoints to get you there.</p>
+          <p><a class="btn gold" href="decor-vendor.html">Details</a> <a class="btn support" href="https://www.curseforge.com/wow/addons/decor-vendor">Download on CurseForge</a></p>
         </div>
-      </article>
+      </div>
+    </section>
 
-      <article class="card" data-game="forever">
-        <img class="addon-icon" src="icon-rankswap.jpg" alt="RankSwap icon" width="48" height="48">
-        <span class="badge live">Live — v1.03</span>
-        <h3><a href="rankswap.html">RankSwap</a></h3>
-        <p>Auto-upgrades your action-bar spells to the highest rank you have learned, after a trainer visit. Plus a hunter ammo checker.</p>
-        <p class="meta"><span class="game-badge forever">WoW: Forever</span></p>
-        <div class="actions">
-          <a class="primary" href="rankswap.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/rankswap">CurseForge</a>
-        </div>
-      </article>
+    <section id="addons">
+      <h2>All the addons</h2>
+      <p class="lead">Seven addons, all by MidniteDestiny. Click any name for details, commands, and the download link.</p>
+      <div class="filters" role="group" aria-label="Filter addons by game version">
+        <button type="button" class="filter-btn active" data-filter="all">All (7)</button>
+        <button type="button" class="filter-btn" data-filter="retail">Retail WoW (4)</button>
+        <button type="button" class="filter-btn" data-filter="forever">WoW: Forever (6)</button>
+      </div>
+      <p class="small" id="search-note" hidden></p>
+      <div class="table-wrap">
+      <table class="addon-table">
+        <thead><tr><th>Addon</th><th>Version</th><th>Game</th><th></th></tr></thead>
+        <tbody>
+          <tr data-game="retail" data-name="decor vendor housing decor gallery previews waypoints">
+            <td><img class="addon-icon table-icon" src="icon-decor-vendor.png" alt="Decor Vendor icon" width="48" height="48"> <strong><a href="decor-vendor.html">Decor Vendor</a></strong><br><span class="muted">Find every vendor that sells housing decor — with a gallery, previews, and waypoints to get you there.</span></td>
+            <td><span class="badge live">v2.33</span></td>
+            <td><span class="game-badge retail">Retail WoW</span><span class="game-badge cat">Housing</span></td>
+            <td><a href="decor-vendor.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/decor-vendor">CurseForge</a></td>
+          </tr>
+          <tr data-game="forever" data-name="rankswap spells ranks trainer hunter ammo">
+            <td><img class="addon-icon table-icon" src="icon-rankswap.jpg" alt="RankSwap icon" width="48" height="48"> <strong><a href="rankswap.html">RankSwap</a></strong><br><span class="muted">Auto-upgrades your action-bar spells to the highest rank you have learned, after a trainer visit. Plus a hunter ammo checker.</span></td>
+            <td><span class="badge live">v1.03</span></td>
+            <td><span class="game-badge forever">WoW: Forever</span></td>
+            <td><a href="rankswap.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/rankswap">CurseForge</a></td>
+          </tr>
+          <tr data-game="forever" data-name="forever map levels zone level ranges world map continent badges minimap faction">
+            <td><img class="addon-icon table-icon" src="icon-forever-map-levels.jpg" alt="Forever Map Levels icon" width="48" height="48"> <strong><a href="forever-map-levels.html">Forever Map Levels</a></strong><br><span class="muted">Zone level ranges right on your world map, continent badges, and minimap — with faction letters for where you can quest.</span></td>
+            <td><span class="badge live">v1.01</span></td>
+            <td><span class="game-badge forever">WoW: Forever</span><span class="game-badge cat">Quests &amp; Leveling</span></td>
+            <td><a href="forever-map-levels.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/forever-map-levels">CurseForge</a></td>
+          </tr>
+          <tr data-game="retail forever" data-name="mountmoniker mounts name personalities ride time 3d">
+            <td><img class="addon-icon table-icon" src="icon-mountmoniker.jpg" alt="MountMoniker icon" width="48" height="48"> <strong><a href="mountmoniker.html">MountMoniker</a></strong><br><span class="muted">Name your mounts, give them personalities, track your ride time, and see them in a 3D dressing room.</span></td>
+            <td><span class="badge live">v1.05</span></td>
+            <td><span class="game-badge retail">Retail WoW</span><span class="game-badge forever">WoW: Forever</span></td>
+            <td><a href="mountmoniker.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/mount-moniker">CurseForge</a></td>
+          </tr>
+          <tr data-game="retail forever" data-name="twilightui player frame action bars moon cast bar">
+            <td><img class="addon-icon table-icon" src="icon-twilightui.png" alt="TwilightUI icon" width="48" height="48"> <strong><a href="twilightui.html">TwilightUI</a></strong><br><span class="muted">A twilight reskin for your player frame and action bars, with a moon-phase cast bar in your class colour.</span></td>
+            <td><span class="badge live">v1.04</span></td>
+            <td><span class="game-badge retail">Retail WoW</span><span class="game-badge forever">WoW: Forever</span><span class="game-badge cat">Unit Frames</span></td>
+            <td><a href="twilightui.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/twilight-ui">CurseForge</a></td>
+          </tr>
+          <tr data-game="forever" data-name="simpletarget simple target npc player name target skull dead respawn">
+            <td><img class="addon-icon table-icon" src="icon-simpletarget.png" alt="SimpleTarget icon" width="48" height="48"> <strong><a href="simpletarget.html">SimpleTarget</a></strong><br><span class="muted">Type any NPC or player name, click TARGET. No macros to make, no macro slots used — and it tells you if your target is dead.</span></td>
+            <td><span class="badge live">v1.02</span></td>
+            <td><span class="game-badge forever">WoW: Forever</span><span class="game-badge cat">Combat</span></td>
+            <td><a href="simpletarget.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/simple-target">CurseForge</a></td>
+          </tr>
+          <tr data-game="retail forever" data-name="afk chibis afk screen xalatath fighters azeroth missed messages">
+            <td><img class="addon-icon table-icon" src="icon-afk-chibis.png" alt="AFK Chibis icon" width="48" height="48"> <strong><a href="afk-chibis.html">AFK Chibis</a></strong><br><span class="muted">Twelve little legends fight while you're away — an animated AFK screen with a spinning Azeroth and your missed messages.</span></td>
+            <td><span class="badge live">v1.05</span></td>
+            <td><span class="game-badge retail">Retail WoW</span><span class="game-badge forever">WoW: Forever</span></td>
+            <td><a href="afk-chibis.html">Details</a><br><a href="https://www.curseforge.com/wow/addons/xalatath-vision">CurseForge</a></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p id="no-results" class="muted" hidden>No addons or guides match that search.</p>
+    </section>
 
-      <article class="card" data-game="forever">
-        <img class="addon-icon" src="icon-forever-map-levels.jpg" alt="Forever Map Levels icon" width="48" height="48">
-        <span class="badge live">Live — v1.01</span>
-        <h3><a href="forever-map-levels.html">Forever Map Levels</a></h3>
-        <p>Zone level ranges right on your world map, continent badges, and minimap — with faction letters for where you can quest.</p>
-        <p class="meta"><span class="game-badge forever">WoW: Forever</span><span class="game-badge cat">Quests &amp; Leveling</span></p>
-        <div class="actions">
-          <a class="primary" href="forever-map-levels.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/forever-map-levels">CurseForge</a>
-        </div>
-      </article>
-
-      <article class="card" data-game="retail forever">
-        <img class="addon-icon" src="icon-mountmoniker.jpg" alt="MountMoniker icon" width="48" height="48">
-        <span class="badge live">Live — v1.05</span>
-        <h3><a href="mountmoniker.html">MountMoniker</a></h3>
-        <p>Name your mounts, give them personalities, track your ride time, and see them in a 3D dressing room.</p>
-        <p class="meta"><span class="game-badge retail">Retail WoW</span><span class="game-badge forever">WoW: Forever</span></p>
-        <div class="actions">
-          <a class="primary" href="mountmoniker.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/mount-moniker">CurseForge</a>
-        </div>
-      </article>
-
-      <article class="card" data-game="retail forever">
-        <img class="addon-icon" src="icon-twilightui.png" alt="TwilightUI icon" width="48" height="48">
-        <span class="badge live">Live — v1.04</span>
-        <h3><a href="twilightui.html">TwilightUI</a></h3>
-        <p>A twilight reskin for your player frame and action bars, with a moon-phase cast bar in your class colour.</p>
-        <p class="meta"><span class="game-badge retail">Retail WoW</span><span class="game-badge forever">WoW: Forever</span><span class="game-badge cat">Unit Frames</span></p>
-        <div class="actions">
-          <a class="primary" href="twilightui.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/twilight-ui">CurseForge</a>
-        </div>
-      </article>
-
-      <article class="card" data-game="forever">
-        <img class="addon-icon" src="icon-simpletarget.png" alt="SimpleTarget icon" width="48" height="48">
-        <span class="badge live">Live — v1.02</span>
-        <h3><a href="simpletarget.html">SimpleTarget</a></h3>
-        <p>Type any NPC or player name, click TARGET. No macros to make, no macro slots used — and it tells you if your target is dead.</p>
-        <p class="meta"><span class="game-badge forever">WoW: Forever</span><span class="game-badge cat">Combat</span></p>
-        <div class="actions">
-          <a class="primary" href="simpletarget.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/simple-target">CurseForge</a>
-        </div>
-      </article>
-
-      <article class="card" data-game="retail forever">
-        <img class="addon-icon" src="icon-afk-chibis.png" alt="AFK Chibis icon" width="48" height="48">
-        <span class="badge live">Live — v1.05</span>
-        <h3><a href="afk-chibis.html">AFK Chibis</a></h3>
-        <p>Twelve little legends fight while you're away — an animated AFK screen with a spinning Azeroth and your missed messages.</p>
-        <p class="meta"><span class="game-badge retail">Retail WoW</span><span class="game-badge forever">WoW: Forever</span></p>
-        <div class="actions">
-          <a class="primary" href="afk-chibis.html">Details</a>
-          <a href="https://www.curseforge.com/wow/addons/xalatath-vision">CurseForge</a>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <section>
-    <h2>Guides</h2>
-    <ul>
-      <li><a href="how-to-find-housing-decor-vendors.html">New guide: How to Find Housing Decor Vendors in WoW</a> — install Decor Vendor, browse the gallery, follow the waypoint, and buy the piece you want.</li>
-      <li><a href="winter-veil-housing-decor.html">New guide: Winter Veil Housing Decor in WoW</a> — Winter Veil starts December 15, 2026 — the gold-priced gifts are live now with Holly and Jolli, the rest wait for the event.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Latest updates</h2>
-    <ul id="updates-list">
+    <section id="guides">
+      <h2>Guides</h2>
+      <p class="guide-row" data-name="how to find housing decor vendors wow"><a href="how-to-find-housing-decor-vendors.html">How to Find Housing Decor Vendors in WoW</a> — install Decor Vendor, browse the gallery, follow the waypoint, and buy the piece you want.</p>
+      <p class="guide-row" data-name="winter veil housing decor wow holly jolli gifts"><a href="winter-veil-housing-decor.html">Winter Veil Housing Decor in WoW</a> — Winter Veil starts December 15, 2026 — the gold-priced gifts are live now with Holly and Jolli, the rest wait for the event.</p>
+    </section>
+  </div>
+  <aside class="sidebar">
+    <section class="side-box" id="updates">
+      <h3>Latest updates</h3>
+      <ul id="updates-list">
+      <li><strong>Dec 7, 2026 — Site redesigned</strong> in a Wowhead-style layout — top search, addon table, and a sidebar with the latest updates.</li>
       <li><strong>Dec 6, 2026 — SimpleTarget 1.02 is live</strong> on CurseForge — dragging or minimizing the window in combat no longer throws an ADDON_ACTION_BLOCKED error; the window just stays put until the fight ends.</li>
       <li><strong>Dec 5, 2026 — Decor Vendor 2.33 is live</strong> on CurseForge — the Ornament of Midnight is hidden until Winter Veil begins Dec 15, and the Support page now has a Website button linking here.</li>
       <li><strong>Dec 5, 2026 — SimpleTarget 1.01 is live</strong> on CurseForge — partial-name matching and raid-marker toggles are now on by default, plus a settings cogwheel in the title bar.</li>
@@ -162,56 +136,86 @@
       <li class="older"><strong>Nov 20, 2026 — RankSwap 1.03 is live</strong>, with the options panel and login fix.</li>
       <li class="older"><strong>Nov 28, 2026 — Simple Target 1.00 is live</strong> on CurseForge, for WoW: Forever.</li>
       <li class="older"><strong>AFK Chibis 1.05</strong> — the AFK screen, renamed from Xal'atath Vision, with twelve chibi fighters on Retail and seven on Forever.</li>
-    </ul>
-    <p><button type="button" class="toggle-btn" id="toggle-updates" aria-expanded="false">Show older updates</button></p>
-    <p class="small">Versions and dates are updated here when a new version goes live. If a CurseForge page shows a newer version than this site, CurseForge is right.</p>
-  </section>
-
-  <section>
-    <h2>Follow along</h2>
-    <p>
-      <a class="btn social-card instagram" href="https://www.instagram.com/midnitedestiny">Instagram — @midnitedestiny</a>
-      <a class="btn social-card youtube" href="https://www.youtube.com/@MidniteDestiny">YouTube — @MidniteDestiny</a>
-      <a class="btn social-card tiktok" href="https://www.tiktok.com/@midnitedestiny">TikTok — @midnitedestiny</a>
-    </p>
-    <p class="muted">Reels and housing guides on Instagram, guides and original songs on YouTube.</p>
-  </section>
-
-  <section>
-    <h2>Support the addons</h2>
-    <p>All seven addons are free. If one of them makes your game better, you can support its development — every bit is optional and appreciated.</p>
-    <p><a class="btn support social-card paypal" href="https://paypal.me/midnitedestiny">Donate on PayPal</a>
-    <a class="btn social-card bmac" href="https://www.buymeacoffee.com/midnitedestiny">Buy Me A Coffee</a>
-    <a class="btn social-card kofi" href="https://ko-fi.com/midnitedestiny">Ko-fi (0% on one-off tips)</a>
-    <a class="btn social-card throne" href="https://throne.com/midnitedestiny">Throne wishlist</a>
-    <a class="btn" href="support.html">More ways to support</a></p>
-  </section>
+      </ul>
+      <p><button type="button" class="toggle-btn" id="toggle-updates" aria-expanded="false">Show older updates</button></p>
+      <p class="small">Versions and dates are updated here when a new version goes live. If a CurseForge page shows a newer version than this site, CurseForge is right.</p>
+    </section>
+    <section class="side-box">
+      <h3>Support the addons</h3>
+      <p>All seven addons are free. If one of them makes your game better, you can support its development — every bit is optional and appreciated.</p>
+      <p><a class="btn support social-card paypal" href="https://paypal.me/midnitedestiny">Donate on PayPal</a>
+      <a class="btn social-card bmac" href="https://www.buymeacoffee.com/midnitedestiny">Buy Me A Coffee</a>
+      <a class="btn social-card kofi" href="https://ko-fi.com/midnitedestiny">Ko-fi (0% on one-off tips)</a>
+      <a class="btn social-card throne" href="https://throne.com/midnitedestiny">Throne wishlist</a>
+      <a class="btn" href="support.html">More ways to support</a></p>
+    </section>
+    <section class="side-box">
+      <h3>Follow along</h3>
+      <p>
+        <a class="btn social-card instagram" href="https://www.instagram.com/midnitedestiny">Instagram — @midnitedestiny</a>
+        <a class="btn social-card youtube" href="https://www.youtube.com/@MidniteDestiny">YouTube — @MidniteDestiny</a>
+        <a class="btn social-card tiktok" href="https://www.tiktok.com/@midnitedestiny">TikTok — @midnitedestiny</a>
+      </p>
+      <p class="muted">Reels and housing guides on Instagram, guides and original songs on YouTube.</p>
+    </section>
+  </aside>
+  </div>
 </main>
-
 <footer>
-  <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
-  <a href="privacy.html">Privacy</a>
-  <a href="support.html">Support</a>
-  <a href="https://www.instagram.com/midnitedestiny">Instagram</a>
-  <a href="https://www.youtube.com/@MidniteDestiny">YouTube</a>
+  <div class="foot-grid">
+    <div><strong>Addons</strong><a href="decor-vendor.html">Decor Vendor</a><a href="rankswap.html">RankSwap</a><a href="forever-map-levels.html">Forever Map Levels</a><a href="mountmoniker.html">MountMoniker</a><a href="twilightui.html">TwilightUI</a><a href="simpletarget.html">SimpleTarget</a><a href="afk-chibis.html">AFK Chibis</a></div>
+    <div><strong>Guides</strong><a href="how-to-find-housing-decor-vendors.html">How to Find Housing Decor Vendors</a><a href="winter-veil-housing-decor.html">Winter Veil Housing Decor</a></div>
+    <div><strong>Site</strong><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></div>
+    <div><strong>Follow</strong><a href="https://www.instagram.com/midnitedestiny">Instagram</a><a href="https://www.youtube.com/@MidniteDestiny">YouTube</a><a href="https://www.tiktok.com/@midnitedestiny">TikTok</a></div>
+  </div>
   <p class="copy">&copy; 2026 MidniteDestiny. All Rights Reserved.</p>
 </footer>
 <script>
 (function () {
   var buttons = document.querySelectorAll('.filter-btn');
-  var cards = document.querySelectorAll('#addons .card');
+  var rows = document.querySelectorAll('.addon-table tbody tr');
+  var guides = document.querySelectorAll('.guide-row');
+  var note = document.getElementById('search-note');
+  var noResults = document.getElementById('no-results');
+  var currentFilter = 'all';
+  var currentQuery = '';
+  function apply() {
+    var shown = 0;
+    rows.forEach(function (row) {
+      var games = (row.getAttribute('data-game') || '').split(' ');
+      var name = (row.getAttribute('data-name') || '').toLowerCase();
+      var ok = (currentFilter === 'all' || games.indexOf(currentFilter) !== -1) && (!currentQuery || name.indexOf(currentQuery) !== -1);
+      row.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    guides.forEach(function (g) {
+      var name = (g.getAttribute('data-name') || '').toLowerCase();
+      var ok = !currentQuery || name.indexOf(currentQuery) !== -1;
+      g.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (note) {
+      if (currentQuery) { note.hidden = false; note.textContent = 'Showing results for "' + currentQuery + '".'; }
+      else { note.hidden = true; }
+    }
+    if (noResults) noResults.hidden = shown !== 0;
+  }
   buttons.forEach(function (btn) {
     btn.addEventListener('click', function () {
       buttons.forEach(function (b) { b.classList.remove('active'); });
       btn.classList.add('active');
-      var f = btn.getAttribute('data-filter');
-      cards.forEach(function (card) {
-        var games = (card.getAttribute('data-game') || '').split(' ');
-        card.style.display = (f === 'all' || games.indexOf(f) !== -1) ? '' : 'none';
-      });
+      currentFilter = btn.getAttribute('data-filter');
+      apply();
     });
   });
+  var params = new URLSearchParams(window.location.search);
+  var q = (params.get('q') || '').trim().toLowerCase();
+  if (q) {
+    currentQuery = q;
+    var input = document.querySelector('.nav-search input');
+    if (input) input.value = params.get('q');
+    apply();
+  }
   var toggle = document.getElementById('toggle-updates');
   var list = document.getElementById('updates-list');
   if (toggle && list) {
