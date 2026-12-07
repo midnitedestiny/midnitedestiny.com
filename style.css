@@ -327,3 +327,20 @@ footer { text-align: center; }
 .changelog-strip { border-left: 4px solid var(--gold); }
 .changelog-strip h2 { margin-top: 0; }
 .changelog-strip ul { margin-bottom: 10px; }
+
+/* v27 — feedback form */
+.form-field { margin-bottom: 16px; }
+.form-field label { display: block; font-weight: 700; margin-bottom: 6px; }
+.form-field input, .form-field select, .form-field textarea {
+  width: 100%; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--card);
+  color: var(--text); font-size: 15px; font-family: inherit;
+}
+.form-field textarea { min-height: 140px; resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+  outline: 2px solid var(--purple); border-color: var(--purple);
+}
+button.btn { font: inherit; cursor: pointer; }
+.form-thanks { background: #123d24; border: 1px solid #1f6b3a; border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; }
+.form-thanks p { margin: 0 0 6px; }
+.form-thanks p:last-child { margin-bottom: 0; }
