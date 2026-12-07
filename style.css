@@ -344,3 +344,6 @@ button.btn { font: inherit; cursor: pointer; }
 .form-thanks { background: #123d24; border: 1px solid #1f6b3a; border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; }
 .form-thanks p { margin: 0 0 6px; }
 .form-thanks p:last-child { margin-bottom: 0; }
+
+/* v28 — Google Form embed */
+.form-embed { border: 1px solid var(--border); border-radius: 12px; background: #fff; width: 100%; }

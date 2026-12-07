@@ -38,55 +38,10 @@
   <div class="layout">
   <div class="content-col">
   <p><a href="index.html">&larr; Home</a></p>
-  <p><a href="index.html">&larr; Home</a></p>
   <h1>Feedback</h1>
-  <p class="lead">Got an idea, a correction, or something that could be better? Tell me here — it lands straight in my inbox.</p>
-  <div class="form-thanks" id="form-thanks" hidden>
-    <p><strong>Thanks! Your feedback was sent.</strong></p>
-    <p>I'll read it soon — if you left an email address, I'll reply there.</p>
-  </div>
-  <form id="feedback-form" action="https://formsubmit.co/contact@midnitedestiny.com" method="POST">
-    <div class="form-field">
-      <label for="fb-name">Your name <span class="muted">(optional)</span></label>
-      <input type="text" id="fb-name" name="name" autocomplete="name">
-    </div>
-    <div class="form-field">
-      <label for="fb-email">Your email <span class="muted">(optional — so I can reply)</span></label>
-      <input type="email" id="fb-email" name="email" autocomplete="email" placeholder="you@example.com">
-    </div>
-    <div class="form-field">
-      <label for="fb-topic">What is it about?</label>
-      <select id="fb-topic" name="topic" required>
-        <option value="Addon idea">Addon idea</option>
-        <option value="Guide correction">Guide correction</option>
-        <option value="Broken link">Broken link</option>
-        <option value="Something about the site">Something about the site</option>
-        <option value="Something else">Something else</option>
-      </select>
-    </div>
-    <div class="form-field">
-      <label for="fb-addon">Which addon? <span class="muted">(optional)</span></label>
-      <select id="fb-addon" name="addon">
-        <option value="">— None / not about an addon —</option>
-      <option value="Decor Vendor">Decor Vendor</option>
-      <option value="RankSwap">RankSwap</option>
-      <option value="Forever Map Levels">Forever Map Levels</option>
-      <option value="MountMoniker">MountMoniker</option>
-      <option value="TwilightUI">TwilightUI</option>
-      <option value="SimpleTarget">SimpleTarget</option>
-      <option value="AFK Chibis">AFK Chibis</option>
-      </select>
-    </div>
-    <div class="form-field">
-      <label for="fb-message">Your feedback</label>
-      <textarea id="fb-message" name="message" required placeholder="Tell me what's on your mind&hellip;"></textarea>
-    </div>
-    <input type="hidden" name="_subject" value="New feedback from midnitedestiny.com">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://midnitedestiny.com/feedback.html?sent=1">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <p><button type="submit" class="btn gold">Send feedback</button></p>
-  </form>
+  <p class="lead">Got an idea, a correction, or something that could be better? Fill in the form below.</p>
+<iframe class="form-embed" src="https://docs.google.com/forms/d/e/1FAIpQLSczAYYgHbfBEJu_xp8XpvneUhM_tjTmHY7i2wGG7o-URs6vsQ/viewform?embedded=true" width="100%" height="1000" frameborder="0" marginheight="0" marginwidth="0" title="MidniteDestiny feedback form">Loading&hellip;</iframe>
+  <p class="muted">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSczAYYgHbfBEJu_xp8XpvneUhM_tjTmHY7i2wGG7o-URs6vsQ/viewform">Open it in a new tab</a>.</p>
   <h2>Addon bug reports</h2>
   <p>Found a bug in an addon? Please still send that as a direct message on CurseForge, so the report stays with the addon — comments are turned off there. This form is for ideas, guide corrections, broken links, and anything about the site.</p>
   <p class="muted">Prefer email? Write to <a href="mailto:contact@midnitedestiny.com">contact@midnitedestiny.com</a>.</p>
@@ -152,17 +107,5 @@
   </div>
   <p class="copy">&copy; 2026 MidniteDestiny. All Rights Reserved.</p>
 </footer>
-<script>
-(function () {
-  var params = new URLSearchParams(window.location.search);
-  if (params.get('sent') === '1') {
-    var thanks = document.getElementById('form-thanks');
-    var form = document.getElementById('feedback-form');
-    if (thanks) thanks.hidden = false;
-    if (form) form.hidden = true;
-    if (thanks) thanks.scrollIntoView();
-  }
-})();
-</script>
 </body>
 </html>
