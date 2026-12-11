@@ -347,3 +347,16 @@ button.btn { font: inherit; cursor: pointer; }
 
 /* v28 — Google Form embed */
 .form-embed { border: 1px solid var(--border); border-radius: 12px; background: #fff; width: 100%; }
+
+/* v30 — guide screenshots */
+.guide-figure { margin: 20px 0; }
+.guide-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid rgba(242, 201, 76, 0.35);
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+.guide-figure figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
