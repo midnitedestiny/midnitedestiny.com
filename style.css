@@ -360,3 +360,11 @@ button.btn { font: inherit; cursor: pointer; }
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
 }
 .guide-figure figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
+
+/* As Featured In */
+.featured-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-bottom: 16px; }
+.featured-card { padding: 14px; }
+.featured-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; display: block; margin-bottom: 10px; }
+.featured-card h3 { font-size: 16px; line-height: 1.35; }
+.featured-card p { font-size: 14px; }
+.featured-row { margin: 8px 0; }
